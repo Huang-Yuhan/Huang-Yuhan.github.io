@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>Portfolio | 个人项目作品集 | 爱吃冰淇淋的萨卡兹的博客</title><meta name="author" content="爱吃冰淇淋的萨卡兹"><meta name="copyright" content="爱吃冰淇淋的萨卡兹"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="🎮 游戏开发项目 (Game Development)2025 鹰角网络暑期训练营 存档系统： 基于 ES3 插件实现了稳定高效的存档框架，支持自定义机关状态（是否开启，位姿）的序列化，基于存档点的复活和读档 对话工具： 结合 Unity Timeline 开发了可视化的对话气泡编辑器，使策划人员能够快速制作和调整剧情动画。 渲染效果： 利用模板缓冲（Stencil Buffer）技术实现了在树">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Portfolio | 个人项目作品集">
+<meta property="og:url" content="https://huang-yuhan.github.io/projects/index.html">
+<meta property="og:site_name" content="爱吃冰淇淋的萨卡兹的博客">
+<meta property="og:description" content="🎮 游戏开发项目 (Game Development)2025 鹰角网络暑期训练营 存档系统： 基于 ES3 插件实现了稳定高效的存档框架，支持自定义机关状态（是否开启，位姿）的序列化，基于存档点的复活和读档 对话工具： 结合 Unity Timeline 开发了可视化的对话气泡编辑器，使策划人员能够快速制作和调整剧情动画。 渲染效果： 利用模板缓冲（Stencil Buffer）技术实现了在树">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://huang-yuhan.github.io/img/avatar.jpg">
+<meta property="article:published_time" content="2025-12-17T13:54:11.000Z">
+<meta property="article:modified_time" content="2026-03-08T08:55:04.125Z">
+<meta property="article:author" content="爱吃冰淇淋的萨卡兹">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://huang-yuhan.github.io/img/avatar.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Portfolio | 个人项目作品集",
+  "url": "https://huang-yuhan.github.io/projects/",
+  "image": "https://huang-yuhan.github.io/img/avatar.jpg",
+  "datePublished": "2025-12-17T13:54:11.000Z",
+  "dateModified": "2026-03-08T08:55:04.125Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "爱吃冰淇淋的萨卡兹",
+      "url": "https://huang-yuhan.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://huang-yuhan.github.io/projects/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.5.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'Portfolio | 个人项目作品集',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 8.1.1"><script src="/assets/js/DPlayer.min.js"></script></head><body><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">爱吃冰淇淋的萨卡兹的博客</span></a><a class="nav-page-title" href="/"><span class="site-name">Portfolio | 个人项目作品集</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"></div></nav><div id="post-info"><h1 class="post-title">Portfolio | 个人项目作品集</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2025-12-17T13:54:11.000Z" title="发表于 2025-12-17 21:54:11">2025-12-17</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-03-08T08:55:04.125Z" title="更新于 2026-03-08 16:55:04">2026-03-08</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h2 id="🎮-游戏开发项目-Game-Development"><a href="#🎮-游戏开发项目-Game-Development" class="headerlink" title="🎮 游戏开发项目 (Game Development)"></a>🎮 游戏开发项目 (Game Development)</h2><h3 id="2025-鹰角网络暑期训练营"><a href="#2025-鹰角网络暑期训练营" class="headerlink" title="2025 鹰角网络暑期训练营"></a>2025 鹰角网络暑期训练营</h3><ul>
+<li>存档系统： 基于 ES3 插件实现了稳定高效的存档框架，支持自定义机关状态（是否开启，位姿）的序列化，基于存档点的复活和读档</li>
+<li>对话工具： 结合 Unity Timeline 开发了可视化的对话气泡编辑器，使策划人员能够快速制作和调整剧情动画。</li>
+<li>渲染效果： 利用模板缓冲（Stencil Buffer）技术实现了在树林中的Dither Culling效果，在保持性能的同时增强了画面的视觉表现。</li>
+<li>双人控制： 通过 InputSystem 实现了双手柄独立控制两个角色，支持同屏多人玩法。</li>
+<li>架构设计： 综合运用状态机管理角色状态、消息分发中心处理模块通信、单例模式管理全局资源，保证了代码的清晰与可维护性。</li>
+</ul>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HxP5STy18l4?si=V4fgwvPYHga2Fovh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HjoHz19wLfA?si=cQUI1TXzAmfVCWak" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+<h3 id="2025-Global-GameJam-参赛作品"><a href="#2025-Global-GameJam-参赛作品" class="headerlink" title="2025 Global GameJam 参赛作品"></a>2025 Global GameJam 参赛作品</h3><blockquote>
+<p><strong>技术栈：</strong> Unity &#x2F; C#<br><strong>个人职责：</strong> 核心逻辑开发</p>
+</blockquote>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113854096933791&bvid=BV1zRwBeqEAm&cid=27956612970&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="600" style="max-width: 800px; display: block; margin: 20px auto;"></iframe>
+
+
+<hr>
+<h3 id="腾讯游戏极限开发大赛-上交-复旦赛区"><a href="#腾讯游戏极限开发大赛-上交-复旦赛区" class="headerlink" title="腾讯游戏极限开发大赛 (上交&#x2F;复旦赛区)"></a>腾讯游戏极限开发大赛 (上交&#x2F;复旦赛区)</h3><p><strong>作品名称：</strong> Conflict of Nations<br><strong>项目简介：</strong> 一款融合了资源管理与战略扩张的策略游戏。玩家需在招兵买马与建筑升级之间平衡资源，通过点击“国策”系统影响战局走势。</p>
+<div id="dplayer0" class="dplayer hexo-tag-dplayer-mark" style="margin-bottom: 20px;"></div><script>(function(){var player = new DPlayer({"container":document.getElementById("dplayer0"),"loop":true,"video":{"url":"/projects/conflict-of-nations.mp4"}});window.dplayers||(window.dplayers=[]);window.dplayers.push(player);})()</script>
+
+<ul>
+<li><strong>试玩下载：</strong> <a target="_blank" rel="noopener" href="https://share.weiyun.com/peLsBTJB">微云链接</a> (密码：mgeh48)</li>
+</ul>
+<hr>
+<h3 id="欢乐迪斯科-2024-Global-GameJam"><a href="#欢乐迪斯科-2024-Global-GameJam" class="headerlink" title="欢乐迪斯科 (2024 Global GameJam)"></a>欢乐迪斯科 (2024 Global GameJam)</h3><p><strong>项目简介：</strong> 充满魔性的 Emoji 射击游戏。核心机制围绕“情感转换”，玩家需将“红温状态”的 Emoji 击中并转化为“欢乐豆”。</p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=369417938&bvid=BV1sZ4y1E7P7&cid=1422989612&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="600" style="max-width: 800px; display: block; margin: 20px auto;"></iframe>
+
+<ul>
+<li><strong>发布平台：</strong> <a target="_blank" rel="noopener" href="https://anzwurgon.itch.io/happydisco">Itch.io</a> | <a target="_blank" rel="noopener" href="https://globalgamejam.org/games/2024/huanledisike-happydisco-1">GlobalGameJam</a> | <a target="_blank" rel="noopener" href="https://www.gmhub.com/game/4228">GMHub</a></li>
+</ul>
+<hr>
+<h3 id="2D-兵棋推演系统与地图编辑器-SE3305-课程作业"><a href="#2D-兵棋推演系统与地图编辑器-SE3305-课程作业" class="headerlink" title="2D 兵棋推演系统与地图编辑器 (SE3305 课程作业)"></a>2D 兵棋推演系统与地图编辑器 (SE3305 课程作业)</h3><p><strong>项目简介：</strong> 仿《世界征服者4》开发的硬核兵棋游戏。包含完整的移动、攻击逻辑及战略点判定系统。<br><strong>亮点：</strong> 独立设计并实现了一套 <strong>Unity 地图编辑器</strong>，支持自定义战场配置。</p>
+<p><strong>游戏演示：</strong></p>
+<div id="dplayer1" class="dplayer hexo-tag-dplayer-mark" style="margin-bottom: 20px;"></div><script>(function(){var player = new DPlayer({"container":document.getElementById("dplayer1"),"video":{"url":"/projects/TheWarGame.mp4"}});window.dplayers||(window.dplayers=[]);window.dplayers.push(player);})()</script>
+<p><strong>编辑器演示：</strong></p>
+<div id="dplayer2" class="dplayer hexo-tag-dplayer-mark" style="margin-bottom: 20px;"></div><script>(function(){var player = new DPlayer({"container":document.getElementById("dplayer2"),"video":{"url":"/projects/TheWarMapEditor.mp4"}});window.dplayers||(window.dplayers=[]);window.dplayers.push(player);})()</script>
+
+<ul>
+<li><strong>试玩下载：</strong> <a target="_blank" rel="noopener" href="https://share.weiyun.com/WAnymO0N">微云链接</a> (密码：hc9g7b)</li>
+</ul>
+<hr>
+<h2 id="💻-计算机图形学与软件工程"><a href="#💻-计算机图形学与软件工程" class="headerlink" title="💻 计算机图形学与软件工程"></a>💻 计算机图形学与软件工程</h2><h3 id="计算机图形学：不倒翁物理仿真系统"><a href="#计算机图形学：不倒翁物理仿真系统" class="headerlink" title="计算机图形学：不倒翁物理仿真系统"></a>计算机图形学：不倒翁物理仿真系统</h3><blockquote>
+<p><strong>技术栈：</strong> C++ &#x2F; OpenGL &#x2F; 物理引擎模拟</p>
+</blockquote>
+<p><strong>核心功能：</strong> * 基于 OpenGL 的实时渲染。</p>
+<ul>
+<li>物理仿真：不倒翁重心与碰撞模拟。</li>
+<li>视觉特效：阴影贴图 (Shadow Mapping) 与粒子系统 (Particle System)。</li>
+</ul>
+<div id="dplayer3" class="dplayer hexo-tag-dplayer-mark" style="margin-bottom: 20px;"></div><script>(function(){var player = new DPlayer({"container":document.getElementById("dplayer3"),"video":{"url":"/projects/CG.mp4"}});window.dplayers||(window.dplayers=[]);window.dplayers.push(player);})()</script>
+
+<ul>
+<li><strong>工程链接：</strong> <a target="_blank" rel="noopener" href="https://share.weiyun.com/lkI7r7bN">微云下载</a> (密码：kuhatp)</li>
+</ul>
+<hr>
+<h3 id="上海交通大学第十五届软件展示会"><a href="#上海交通大学第十五届软件展示会" class="headerlink" title="上海交通大学第十五届软件展示会"></a>上海交通大学第十五届软件展示会</h3><p><strong>获奖&#x2F;参赛作品：</strong> imaginary space</p>
+<ul>
+<li><strong>详细介绍：</strong> <a target="_blank" rel="noopener" href="https://mp.weixin.qq.com/s/s7qW14fDBnAAsvYPbijmtA">微信公众号推文展示</a></li>
+</ul>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://huang-yuhan.github.io">爱吃冰淇淋的萨卡兹</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://huang-yuhan.github.io/projects/">https://huang-yuhan.github.io/projects/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://huang-yuhan.github.io" target="_blank">爱吃冰淇淋的萨卡兹的博客</a>！</span></div></div><div class="tag_share"><div class="post-share"><div class="social-share" data-image="/img/avatar.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/physics-simulation-demo/" title="物理模拟demo"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">物理模拟demo</div></div><div class="info-2"><div class="info-item-1">SPH demo   </div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">爱吃冰淇淋的萨卡兹</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">2</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">0</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Huang-Yuhan"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%F0%9F%8E%AE-%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE-Game-Development"><span class="toc-number">1.</span> <span class="toc-text">🎮 游戏开发项目 (Game Development)</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2025-%E9%B9%B0%E8%A7%92%E7%BD%91%E7%BB%9C%E6%9A%91%E6%9C%9F%E8%AE%AD%E7%BB%83%E8%90%A5"><span class="toc-number">1.1.</span> <span class="toc-text">2025 鹰角网络暑期训练营</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2025-Global-GameJam-%E5%8F%82%E8%B5%9B%E4%BD%9C%E5%93%81"><span class="toc-number">1.2.</span> <span class="toc-text">2025 Global GameJam 参赛作品</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%E6%9E%81%E9%99%90%E5%BC%80%E5%8F%91%E5%A4%A7%E8%B5%9B-%E4%B8%8A%E4%BA%A4-%E5%A4%8D%E6%97%A6%E8%B5%9B%E5%8C%BA"><span class="toc-number">1.3.</span> <span class="toc-text">腾讯游戏极限开发大赛 (上交&#x2F;复旦赛区)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%AC%A2%E4%B9%90%E8%BF%AA%E6%96%AF%E7%A7%91-2024-Global-GameJam"><span class="toc-number">1.4.</span> <span class="toc-text">欢乐迪斯科 (2024 Global GameJam)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2D-%E5%85%B5%E6%A3%8B%E6%8E%A8%E6%BC%94%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%9C%B0%E5%9B%BE%E7%BC%96%E8%BE%91%E5%99%A8-SE3305-%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A"><span class="toc-number">1.5.</span> <span class="toc-text">2D 兵棋推演系统与地图编辑器 (SE3305 课程作业)</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%F0%9F%92%BB-%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B"><span class="toc-number">2.</span> <span class="toc-text">💻 计算机图形学与软件工程</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%EF%BC%9A%E4%B8%8D%E5%80%92%E7%BF%81%E7%89%A9%E7%90%86%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F"><span class="toc-number">2.1.</span> <span class="toc-text">计算机图形学：不倒翁物理仿真系统</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E7%AC%AC%E5%8D%81%E4%BA%94%E5%B1%8A%E8%BD%AF%E4%BB%B6%E5%B1%95%E7%A4%BA%E4%BC%9A"><span class="toc-number">2.2.</span> <span class="toc-text">上海交通大学第十五届软件展示会</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/physics-simulation-demo/" title="物理模拟demo">物理模拟demo</a><time datetime="2025-12-17T14:48:08.000Z" title="发表于 2025-12-17 22:48:08">2025-12-17</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/projects/" title="Portfolio | 个人项目作品集">Portfolio | 个人项目作品集</a><time datetime="2025-12-17T13:54:11.000Z" title="发表于 2025-12-17 21:54:11">2025-12-17</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 爱吃冰淇淋的萨卡兹</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.1</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.3"></script><script src="/js/main.js?v=5.5.3"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
