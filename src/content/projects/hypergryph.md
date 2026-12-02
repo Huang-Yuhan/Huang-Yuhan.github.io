@@ -1,6 +1,7 @@
 ---
 title: "鹰角网络暑期训练营"
 homeTitle: "鹰角网络实习"
+cover: "hypergryph"
 priority: 2
 group: "游戏开发"
 tech: "Unity / C#"
