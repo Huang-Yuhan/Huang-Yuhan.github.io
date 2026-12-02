@@ -2,12 +2,18 @@
 title: "VSE-VK"
 group: "图形学与软件工程"
 tech: "C++ / Vulkan / ImGui"
-summary: "支持场景编辑与运行预览的 Vulkan 编辑器，由 GPU 为两个视图独立选择可见几何和细节层级。"
+summary: "参考 UE5 Nanite 的虚拟几何系统，在 Vulkan 编辑器中按视图选择可见的网格簇和细节层级。"
+cover: "vse-vk-lod"
 anchor: "vse-vk"
-context: "双视图场景编辑器与 GPU 驱动渲染"
+context: "参考 UE5 Nanite 的虚拟几何渲染实验"
 ---
 
-在 VSE-VK 中，可以从两个角度观察同一个场景。Scene View 使用编辑器相机，方便从任意位置检查场景；Game View 使用场景相机，呈现运行时的画面。进入 Play 模式时，编辑器会复制场景，在副本里运行。
+我们参考 Unreal Engine 5 的 Nanite，在 VSE-VK 中实现了基于网格簇（cluster）的虚拟几何渲染。模型放大后，轮廓需要更多三角形来描述；拉远后，较粗的几何也能保留它在屏幕上的主要形状。把网格组织成簇层级后，GPU 就可以针对当前视角选择细节。
+
+<figure style="margin:1.5rem 0">
+  <img src="/covers/vse-vk-lod.webp" width="840" height="340" style="display:block;width:100%;height:auto" alt="同一球形轮廓的两种几何精度，左侧三角形密集，右侧较为稀疏">
+  <figcaption>几何细节层级原理示意：左侧保留更多三角形，右侧用较少的三角形近似相同轮廓。</figcaption>
+</figure>
 
 ### 同一个模型，两种观察距离
 
