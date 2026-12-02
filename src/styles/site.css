@@ -77,6 +77,10 @@ main { min-height: calc(100vh - 175px); }
 .prose a, .articles a { color: var(--accent); }
 .prose ul { padding-left: 1.45rem; }
 .prose li { margin-block: .4rem; }
+.prose img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+.vse-comparison { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 1rem; margin-block: 1.5rem; }
+.vse-comparison figure { margin: 0; }
+.vse-comparison figcaption { color: var(--soft); font-size: .9rem; }
 .prose blockquote { color: var(--soft); border-left: 2px solid var(--accent); padding-left: 1rem; }
 .prose :is(video,iframe) { width: 100%; height: auto; display: block; aspect-ratio: 16/9; background: #080b10; border: 1px solid var(--line); border-radius: 8px; margin-block: 1.25rem; }
 .articles > p { color: var(--soft); margin: 1.5rem 0; }
