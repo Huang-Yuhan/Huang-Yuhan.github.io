@@ -1,5 +1,6 @@
 ---
 title: "鹰角网络暑期训练营"
+priority: 2
 group: "游戏开发"
 tech: "Unity / C#"
 summary: "双手柄控制、时间轴对话工具与存档系统。"

@@ -1,5 +1,6 @@
 ---
 title: "VSE-VK"
+priority: 1
 group: "图形学与软件工程"
 tech: "C++ / Vulkan 1.4 / ImGui"
 summary: "参考 UE5 Nanite 的虚拟几何系统，在 Vulkan 编辑器中按视图选择可见的网格簇和细节层级。"
