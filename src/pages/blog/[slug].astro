@@ -1,0 +1,13 @@
+---
+import Site from '../../layouts/Site.astro';
+export function getStaticPaths() {
+  const posts = import.meta.glob('../../content/blog/*.md', { eager: true });
+  return Object.entries(posts).map(([path, post]) => ({
+    params: { slug: path.split('/').pop().slice(0, -3) },
+    props: { post }
+  }));
+}
+const { post } = Astro.props;
+const { Content, frontmatter } = post;
+---
+<Site title={frontmatter.title}><article><h1>{frontmatter.title}</h1><Content /></article></Site>

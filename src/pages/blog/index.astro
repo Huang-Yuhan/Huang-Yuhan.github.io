@@ -1,0 +1,12 @@
+---
+import Site from '../../layouts/Site.astro';
+const modules = import.meta.glob('../../content/blog/*.md', { eager: true });
+const posts = Object.entries(modules).map(([path, post]) => ({
+  slug: path.split('/').pop().slice(0, -3),
+  ...post.frontmatter
+})).sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+---
+<Site title="技术文章">
+  <h1>技术文章</h1>
+  {posts.length ? <ul>{posts.map(post => <li><a href={'/blog/' + post.slug + '/'}>{post.title}</a></li>)}</ul> : <p>暂时还没有发布技术文章。</p>}
+</Site>
