@@ -1,10 +1,15 @@
 ---
 import { projects } from '../lib/projects.js';
-const picks = ['tumbler','conflict-of-nations'].map(slug => projects.find(p => p.slug === slug));
+const picks = ['hypergryph','the-war'].map(slug => projects.find(p => p.slug === slug));
 ---
 <div class="card-grid">{picks.map(project => (
   <a class="work-card" href={'/projects/' + project.slug + '/'}>
-    <div class={'cover cover-' + project.cover}><img src={'/covers/' + project.cover + '.webp'} alt="" loading="lazy" /></div>
-    <div class="card-body"><small>{project.tech}</small><h3>{project.title}</h3><p>{project.summary}</p><span aria-hidden="true" class="arrow">↗</span></div>
+    {project.cover
+      ? <div class="cover"><img src={'/covers/' + project.cover + '.webp'} alt="" loading="lazy" /></div>
+      : <div class="cover tech-cover" aria-hidden="true">{project.tech}</div>}
+    <div class="card-body"><small>{project.context}</small><h3>{project.homeTitle ?? project.title}</h3><p>{project.summary}</p><span aria-hidden="true" class="arrow">↗</span></div>
   </a>
 ))}</div>
+<style>
+  .tech-cover { display: grid; align-items: end; padding: 1.5rem; color: #f5d590; font: 700 clamp(2rem,4vw,3.7rem)/1 Consolas,monospace; letter-spacing: -.06em; background: repeating-linear-gradient(135deg,transparent 0 24px,#ffffff08 24px 25px),linear-gradient(110deg,#332d27,#453d30 68%,#242526); }
+</style>

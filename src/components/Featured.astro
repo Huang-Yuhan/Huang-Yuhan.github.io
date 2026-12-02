@@ -1,8 +1,10 @@
 ---
 import { featuredProjects } from '../lib/projects.js';
+const { single = false } = Astro.props;
+const selected = single ? featuredProjects.slice(0, 1) : featuredProjects;
 ---
-<section class="featured-pair" aria-label="代表项目">
-  {featuredProjects.map(project => (
+<section class:list={['featured-pair', {single}]} aria-label="代表项目">
+  {selected.map(project => (
     <a class="spotlight" href={'/projects/' + project.slug + '/'}>
       {project.cover && <img src={'/covers/' + project.cover + '.webp'} alt="" fetchpriority="high" />}
       <div class="spotlight-copy">
@@ -24,5 +26,10 @@ import { featuredProjects } from '../lib/projects.js';
   p { color: #dae0e9; line-height: 1.65; }
   .details { display: inline-block; color: var(--accent); margin-top: 1.2rem; }
   .spotlight:hover { border-color: var(--accent); }
+  .single { grid-template-columns: 1fr; }
+  .single .spotlight { min-height: clamp(320px,34vw,430px); }
+  .single .spotlight-copy { max-width: 38rem; }
+  .single h2 { font-size: clamp(3.4rem,7vw,6.5rem); }
+  .single .spotlight::before { background: linear-gradient(90deg,#101620 3%,rgba(16,22,32,.95) 26%,rgba(16,22,32,.38) 66%),linear-gradient(0deg,rgba(16,22,32,.77),transparent 66%); }
   @media(max-width: 680px) { .featured-pair { grid-template-columns: 1fr; } .spotlight { min-height: 190px; } }
 </style>
