@@ -7,6 +7,9 @@ const posts = Object.entries(modules).map(([path, post]) => ({
 })).sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
 ---
 <Site title="技术文章">
+  <section class="articles">
   <h1>技术文章</h1>
   {posts.length ? <ul>{posts.map(post => <li><a href={'/blog/' + post.slug + '/'}>{post.title}</a></li>)}</ul> : <p>暂时还没有发布技术文章。</p>}
+  <a href="/projects/">浏览项目作品集 →</a>
+  </section>
 </Site>

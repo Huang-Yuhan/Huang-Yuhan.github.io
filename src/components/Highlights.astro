@@ -1,0 +1,10 @@
+---
+import { projects } from '../lib/projects.js';
+const picks = ['tumbler','conflict-of-nations'].map(slug => projects.find(p => p.slug === slug));
+---
+<div class="card-grid">{picks.map(project => (
+  <a class="work-card" href={'/projects/' + project.slug + '/'}>
+    <div class={'cover cover-' + project.cover}><img src={'/covers/' + project.cover + '.webp'} alt="" loading="lazy" /></div>
+    <div class="card-body"><small>{project.tech}</small><h3>{project.title}</h3><p>{project.summary}</p><span aria-hidden="true" class="arrow">↗</span></div>
+  </a>
+))}</div>

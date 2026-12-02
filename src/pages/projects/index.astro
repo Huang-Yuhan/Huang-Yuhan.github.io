@@ -1,8 +1,24 @@
 ---
 import Site from '../../layouts/Site.astro';
-import { Content } from '../../content/projects/portfolio.md';
+import Featured from '../../components/Featured.astro';
+import { projects, groups } from '../../lib/projects.js';
 ---
 <Site title="项目作品集">
-  <h1>项目作品集</h1>
-  <article><Content /><h3><a href="/physics-simulation-demo/">SPH 物理模拟演示 →</a></h3></article>
+  <div class="intro"><h1>项目作品集</h1><a href="#directory">项目目录 ↓</a></div>
+  <Featured />
+  <div class="directory block" id="directory">
+    {groups.map((group,index) => <section class="directory-section">
+      <h2 id={index === 0 ? '-游戏开发项目-game-development' : '-计算机图形学与软件工程'}>{group}</h2>
+      <div>{projects.filter(p => p.group === group).map(p => (
+        <a class="project-row" id={p.anchor} href={'/projects/'+p.slug+'/'}>
+          {p.slug === 'the-war' && <span id="war-editor" />}
+          <div><small>{p.tech}</small><h3>{p.title}</h3><p>{p.summary}</p></div>
+          {p.cover && <img src={'/covers/'+p.cover+'.webp'} alt="" loading="lazy" />}
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      ))}
+      {index === 1 && <a class="project-row" href="/physics-simulation-demo/"><div><small>物理模拟</small><h3>SPH 演示</h3></div><span class="row-arrow" aria-hidden="true">↗</span></a>}
+      </div>
+    </section>)}
+  </div>
 </Site>

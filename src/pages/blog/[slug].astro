@@ -10,4 +10,4 @@ export function getStaticPaths() {
 const { post } = Astro.props;
 const { Content, frontmatter } = post;
 ---
-<Site title={frontmatter.title}><article><h1>{frontmatter.title}</h1><Content /></article></Site>
+<Site title={frontmatter.title}><article class="reading"><a class="back" href="/blog/">← 技术文章</a><h1>{frontmatter.title}</h1><div class="prose"><Content /></div></article></Site>

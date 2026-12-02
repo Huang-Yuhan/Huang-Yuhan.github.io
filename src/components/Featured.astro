@@ -1,0 +1,13 @@
+---
+import { projects } from '../lib/projects.js';
+const war = projects.find(p => p.slug === 'the-war');
+---
+<section class="feature" aria-labelledby="feature-title">
+  <img class="feature-art" src="/covers/the-war.webp" alt="月夜下，两个阵营的兵棋在六边形地图上交战" fetchpriority="high" />
+  <div class="feature-copy">
+    <span class="kicker"><i></i>游戏开发 <b>/</b> UNITY</span>
+    <h2 id="feature-title">The War<span>.</span></h2>
+    <p>{war.summary}</p>
+    <a class="feature-link" href="/projects/the-war/">查看项目 <span aria-hidden="true">↗</span></a>
+  </div>
+</section>

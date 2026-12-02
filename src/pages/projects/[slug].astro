@@ -1,0 +1,18 @@
+---
+import Site from '../../layouts/Site.astro';
+import { projects } from '../../lib/projects.js';
+export function getStaticPaths() {
+  return projects.map(project => ({ params: {slug: project.slug}, props: {project} }));
+}
+const {project} = Astro.props;
+const {Content} = project;
+---
+<Site title={project.title}>
+  <article class="reading">
+    <a class="back" href={'/projects/#'+project.anchor}>← 项目作品集</a>
+    <small>{project.group} / {project.tech}</small>
+    <h1>{project.title}</h1>
+    {project.context !== project.title && <p class="deck">{project.context}</p>}
+    <div class="prose"><Content /></div>
+  </article>
+</Site>

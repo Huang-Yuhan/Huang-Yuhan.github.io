@@ -1,22 +1,10 @@
 ---
 import Site from '../layouts/Site.astro';
+import Featured from '../components/Featured.astro';
+import Highlights from '../components/Highlights.astro';
 ---
 <Site title="个人主页">
-  <h1>游戏开发与<br />图形学作品集</h1>
-  <p>从 Unity 双人游戏、兵棋地图编辑器，到 Vulkan 渲染与物理模拟。</p>
-  <a class="button" href="/projects/">查看全部项目 →</a>
-  <h2>代表项目</h2>
-  <div class="projects">
-    <a href="/projects/#tumbler-vulkan-engine"><strong>Tumbler Vulkan Engine</strong><span>C++20 / Vulkan · PBR 渲染与 ECS 架构</span></a>
-    <a href="/projects/#war-editor"><strong>2D 兵棋推演与地图编辑器</strong><span>Unity · 回合制战斗与地图配置</span></a>
-    <a href="/physics-simulation-demo/"><strong>SPH 物理模拟</strong><span>模拟演示视频</span></a>
-  </div>
+  <div class="intro"><h1>游戏开发<span class="amp">&amp;</span>图形学</h1><a href="/projects/">完整作品集 ↗</a></div>
+  <Featured />
+  <section class="block"><div class="section-title"><h2>更多作品</h2><a href="/projects/#directory">浏览全部 →</a></div><Highlights /></section>
 </Site>
-<style>
-  .button { display: inline-block; padding: .75rem 1.2rem; border-radius: .3rem; background: #245540; color: white; text-decoration: none; }
-  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); gap: 1rem; }
-  .projects a { padding: 1.2rem; border-top: 2px solid #44715c; background: #efeee6; text-decoration: none; }
-  .projects a:hover strong { text-decoration: underline; }
-  strong, span { display: block; }
-  span { color: #47574e; margin-top: .75rem; font-size: .92rem; }
-</style>
